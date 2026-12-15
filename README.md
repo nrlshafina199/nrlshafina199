@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Nurul Shafina</h1>
 <h3 align="center">A passionate cybersecurity enthusiast focused on Digital Forensics (DFIR), SOC operations, and network security</h3>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=nrlshafina199&label=Visitor&color=2f3692&style=plastic" alt="nrlshafina199" /> </p>
+
 - 🔭 I’m currently working on [4PETAS](https://github.com/Anna-git5/4petas)
 
 - 🌱 I’m currently learning **Digital Forensics (Autopsy, evidence analysis), SOC Operations, Network Security, Web App Security (OWASP ZAP), and Embedded Systems**
@@ -13,6 +15,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
+<a href="https://linkedin.com/in/nrlshafinashkn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nrlshafinashkn" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
